@@ -2,7 +2,7 @@
 Requires Python 3.9+. No packages to install.
 ## Defense video
 
-[VIDEO EXAM CLOUD_SYNC_STUDIO](https://youtu.be/https://youtu.be/FLiA5pzRCys)
+[VIDEO EXAM CLOUD_SYNC_STUDIO](https://youtu.be/FLiA5pzRCys)
 
     python app.py
 
